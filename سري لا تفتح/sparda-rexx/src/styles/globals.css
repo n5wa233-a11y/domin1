@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg: #0b0b0f;
+  --card: #0f1115;
+  --primary: #7c3aed;
+  --gold: #d4af37;
+  --foreground: #e6e6e9;
+}
+
+html,body,#__next{height:100%;}
+body{@apply bg-background text-foreground font-sans; direction: rtl;}
+.container{max-width:1100px;margin:0 auto;padding:0 1rem;}
+.header-gradient{background:linear-gradient(90deg, rgba(124,58,237,0.15), rgba(212,175,55,0.06));}
+.banner{background:linear-gradient(180deg, rgba(124,58,237,0.06), rgba(0,0,0,0.0));}
